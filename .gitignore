@@ -1,0 +1,14 @@
+# Build outputs
+/build/
+/*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+
+# VS Code
+.vscode/
+
+# OS cruft
+.DS_Store
+Thumbs.db
