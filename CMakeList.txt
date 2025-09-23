@@ -1,14 +1,9 @@
-cmake_minimum_required(VERSION 3.20)
-project(MyCppApp LANGUAGES CXX)
-
-# C++ standard (you can change to 17 or 23)
+cmake_minimum_required(VERSION 3.16)
+project(GoblinChase LANGUAGES CXX)
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
-
-# Enable debug symbols if building Debug
-if(CMAKE_BUILD_TYPE STREQUAL "Debug")
-    message(STATUS "Debug build - enabling debug info")
-endif()
-
-# Add the executable
-add_executable(MyCppApp src/main.cpp)
+add_executable(goblin_chase
+  src/main.cpp
+  src/Game.cpp
+)
+target_include_directories(goblin_chase PRIVATE src)
